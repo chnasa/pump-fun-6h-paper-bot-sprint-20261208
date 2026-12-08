@@ -19,7 +19,7 @@
 //     reserve, so a runner is built up ticket by ticket instead of in one
 //     oversized order the curve would reject. A coin that keeps fading
 //     never earns a second ticket.
-//  3. Exits. Bank at +25% over cost, cut at -2% under cost, never hold past
+//  3. Exits. Bank at +25% over cost, cut at -20% under cost, never hold past
 //     60 slots, and leave at once if the creator sells while the bot holds.
 //
 // Guardrail pacing: the run must round-trip at least 20 coins. If the count
